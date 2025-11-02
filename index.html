@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2> EDO MARVELOUS</h2>
+        <nav>
+            <ul>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="images/marv.jpg" alt="My Profile Picture">
+        <p>My journey into frontend development began with a curiosity about how websites actually worked. What started as tinkering with HTML quickly evolved into a passion for crafting engaging and interactive experiences. I love the feeling of bringing
+            ideas to life through code, and I'm always eager to learn new technologies and approaches. And I'm always up for a new challenge!</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="project">
+            <img src="images/form.jpg" alt="Project 1">
+            <h3>Project Title 1</h3>
+            <p>Forms are the backbone of the web. They're the primary way users interact with websites, from logging in to creating accounts to submitting orders. But crafting a good form – one that is user-friendly, accessible, and robust – is more challenging
+                than you might think</p>
+            <a href="#">View Project</a>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to reach out!</p>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Edo Marvelous. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
